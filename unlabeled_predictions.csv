@@ -1,0 +1,7 @@
+recording_id,file,loom_id,sample_rate,predicted_label,confidence,prob_bearing_wear,prob_belt_slip,prob_misalignment,prob_normal
+LV-0006,wav/lv_0006.wav,B-08,2000,normal,0.9833333333333333,0.003,0.013,0.0,0.983
+LV-0008,wav/lv_0008.wav,B-02,2000,misalignment,0.99,0.0,0.003,0.99,0.007
+LV-0052,wav/lv_0052.wav,B-05,2000,normal,0.8333333333333334,0.053,0.113,0.0,0.833
+LV-0058,wav/lv_0058.wav,A-04,2000,normal,0.9666666666666667,0.027,0.007,0.0,0.967
+LV-0104,wav/lv_0104.wav,A-01,2000,normal,0.98,0.007,0.013,0.0,0.98
+LV-0180,wav/lv_0180.wav,A-02,2000,bearing_wear,0.5866666666666667,0.587,0.0,0.0,0.413
